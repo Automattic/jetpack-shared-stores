@@ -22,7 +22,7 @@
 		"typecheck": "tsgo --noEmit"
 	},
 	"dependencies": {
-		"@automattic/jetpack-script-data": "^0.7.0",
+		"@automattic/jetpack-script-data": "^0.7.1-alpha",
 		"@wordpress/api-fetch": "8.1.0",
 		"@wordpress/data": "11.1.0"
 	},

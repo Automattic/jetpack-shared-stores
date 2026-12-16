@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.2.30-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.2.30] - 2026-12-16
 ### Changed
-- Update package dependencies.
+- Update package dependencies. [#55217]
 
 ## [0.2.29] - 2026-12-10
 ### Changed
@@ -167,7 +164,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies. [#49757]
 
-[0.2.30-alpha]: https://github.com/Automattic/jetpack-shared-stores/compare/v0.2.29...v0.2.30-alpha
+[0.2.30]: https://github.com/Automattic/jetpack-shared-stores/compare/v0.2.29...v0.2.30
 [0.2.29]: https://github.com/Automattic/jetpack-shared-stores/compare/v0.2.28...v0.2.29
 [0.2.28]: https://github.com/Automattic/jetpack-shared-stores/compare/v0.2.27...v0.2.28
 [0.2.27]: https://github.com/Automattic/jetpack-shared-stores/compare/v0.2.26...v0.2.27
